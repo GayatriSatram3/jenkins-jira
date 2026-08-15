@@ -30,7 +30,7 @@ pipeline {
                 -u "%JIRA_USER%:%JIRA_TOKEN%" ^
                 -H "Accept: application/json" ^
                 -H "Content-Type: application/json" ^
-                https://satramgayatri.atlassian.net/rest/api/3/issue/DEV-1/transitions ^
+                https://satramgayatri.atlassian.net/rest/api/3/issue/JJ-1/transitions ^
                 -d "{\\"transition\\":{\\"id\\":\\"21\\"}}"
                 '''
             }
