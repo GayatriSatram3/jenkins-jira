@@ -26,7 +26,7 @@ pipeline {
             )]) {
 
                 bat '''
-                curl -X POST ^
+                curl -v -X POST ^
                 -u "%JIRA_USER%:%JIRA_TOKEN%" ^
                 -H "Accept: application/json" ^
                 -H "Content-Type: application/json" ^
